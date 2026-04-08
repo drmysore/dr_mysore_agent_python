@@ -1,0 +1,5 @@
+.dr_mysore_agent/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
